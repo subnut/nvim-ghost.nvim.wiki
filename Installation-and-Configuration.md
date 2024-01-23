@@ -3,7 +3,7 @@ Here are the installation instructions (and configuration examples) for package 
 Contributions are welcome!
 
 ## [lazy.nvim](https://github.com/folke/lazy.nvim)
-#### `lua/plugins/nvim-ghost.lua`
+`lua/plugins/nvim-ghost.lua`
 ```lua
 {
   "subnut/nvim-ghost.nvim",
@@ -20,7 +20,7 @@ Contributions are welcome!
   },
 }
 ```
-#### `lua/config/options.lua`
+`lua/config/options.lua`
 ```lua
 g.nvim_ghost_autostart = 0 -- with this set to 0 an error will happen with the autocommand being setup.
 ```
